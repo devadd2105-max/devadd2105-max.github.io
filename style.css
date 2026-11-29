@@ -1364,5 +1364,21 @@ html[data-theme="dark"] .beyond b.silv{color:#c0c7d0}
 .repomini .legend ul{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px 10px}
 .repomini .legend li{white-space:normal}
 /* shorter repo card: rows keep their natural height */
-#projects .head .repomini>ul{flex:none;grid-auto-rows:auto;align-content:start}
+#projects .head .repomini>ul{flex:1;grid-auto-rows:1fr;align-content:stretch}
 #projects .head .repomini .rrow{min-height:46px;box-sizing:border-box}
+
+/* featured repo (rotates every 30s) */
+.feat{border:1px solid var(--line);border-left:4px solid var(--c,#3b82f6);border-radius:12px;padding:10px 12px;background:color-mix(in srgb,var(--c,#3b82f6) 7%,transparent);display:flex;flex-direction:column;gap:4px;min-height:0}
+.feat[hidden]{display:none}
+.feat-b{display:flex;flex-direction:column;gap:5px;flex:1;transition:opacity .22s}
+.feat-b.out{opacity:0}
+.feat-n{font-size:1.05rem;font-weight:700;line-height:1.2}
+.feat-n i{font-style:normal}
+.feat-b p{margin:0;font-size:.82rem;line-height:1.4;color:var(--mu);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.feat-m{margin-top:auto;display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:.7rem;color:var(--dim)}
+.feat-a{font-weight:700;color:var(--c,var(--y));text-decoration:none;white-space:nowrap}
+.feat-a:hover{text-decoration:underline}
+.feat-d{display:flex;flex-wrap:wrap;gap:5px}
+.feat-d button{width:7px;height:7px;padding:0;min-height:0;border-radius:50%;border:0;background:var(--line);cursor:pointer}
+.feat-d button.on{background:var(--c,var(--y));width:16px;border-radius:99px}
+@media (prefers-reduced-motion:reduce){.feat-b{transition:none}}
