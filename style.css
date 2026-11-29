@@ -1358,3 +1358,11 @@ html[data-theme="dark"] .beyond b.silv{color:#c0c7d0}
  #photography .head .focalcard img{width:100%}
 }
 @media (max-width:600px){.bento .tile .tprev{width:72px;height:54px}.bento .tile .tprev~.tag{max-width:calc(100% - 90px)}}
+
+/* colour key sits in the empty cells beside the 21st repo */
+.repomini li.legend{grid-column:2 / -1;margin-top:0;flex-direction:column;align-items:stretch;justify-content:center;flex-wrap:nowrap;gap:4px;padding:6px 10px}
+.repomini .legend ul{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px 10px}
+.repomini .legend li{white-space:normal}
+/* shorter repo card: rows keep their natural height */
+#projects .head .repomini>ul{flex:none;grid-auto-rows:auto;align-content:start}
+#projects .head .repomini .rrow{min-height:46px;box-sizing:border-box}
