@@ -1382,3 +1382,8 @@ html[data-theme="dark"] .beyond b.silv{color:#c0c7d0}
 .feat-d button{width:7px;height:7px;padding:0;min-height:0;border-radius:50%;border:0;background:var(--line);cursor:pointer}
 .feat-d button.on{background:var(--c,var(--y));width:16px;border-radius:99px}
 @media (prefers-reduced-motion:reduce){.feat-b{transition:none}}
+
+/* 27 repos: colour key takes a full row under the grid */
+.repomini li.legend{grid-column:1 / -1;flex-direction:row;align-items:center;flex-wrap:wrap;gap:6px 14px;padding:7px 10px}
+.repomini .legend ul{display:flex;flex-wrap:wrap;grid-template-columns:none;gap:4px 12px}
+.repomini .legend li{white-space:nowrap}
