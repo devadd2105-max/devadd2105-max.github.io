@@ -1387,3 +1387,27 @@ html[data-theme="dark"] .beyond b.silv{color:#c0c7d0}
 .repomini li.legend{grid-column:1 / -1;flex-direction:row;align-items:center;flex-wrap:wrap;gap:6px 14px;padding:7px 10px}
 .repomini .legend ul{display:flex;flex-wrap:wrap;grid-template-columns:none;gap:4px 12px}
 .repomini .legend li{white-space:nowrap}
+
+/* ===== phone fixes (<=600px) ===== */
+@media (max-width:600px){
+  /* dock: nine equal icon buttons that always fit; the active page is the yellow one */
+  .dock,html .dock,html.px .dock{left:8px;right:8px;width:auto;max-width:none;transform:none;margin:0;padding:5px;gap:0;display:flex;justify-content:space-between;overflow:visible}
+  .dock button,.dock button[aria-current="page"]{flex:1 1 0;min-width:0;width:auto;padding:10px 0;justify-content:center}
+  .dock button span,.dock button[aria-current="page"] span{display:none}
+  .dock button[aria-current="page"]{background:var(--y);color:#02194a;border-radius:999px}
+  .dock .ind{display:none}
+  .dock button svg{width:21px;height:21px}
+  /* code card wraps instead of being cut off */
+  .code pre{white-space:pre-wrap;word-break:break-word;font-size:.8rem;padding:16px}
+  /* corner icons and photos no longer sit on top of titles */
+  .beyond .card h3,.beyond .card h4{padding-right:48px}
+  .bento .tile .tprev~h3{padding-right:76px}
+  .bento .tile .tprev~.tag{max-width:calc(100% - 84px)}
+  /* bigger tap targets for chips and tabs */
+  .tabs button,.chips li{min-height:40px}
+}
+@media (max-width:360px){.dock button svg{width:19px;height:19px}}
+@media (max-width:600px){
+  html .dock button,html .dock button[aria-current="page"]{flex:1 1 0!important;width:0!important;min-width:0!important;max-width:none!important;padding-left:0!important;padding-right:0!important}
+  html .dock button[aria-current="page"]{background:var(--y)!important;color:#02194a!important}
+}
