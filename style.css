@@ -1449,3 +1449,4 @@ html[data-theme="dark"] .beyond b.silv{color:#c0c7d0}
 @media (max-width:760px){.cybtn .cy-l{display:none}.cybtn{padding:0 10px}.cy-t span{display:none}}
 @media (max-width:480px){.topbar .brand>span:last-child{display:none}.topbar .tools{gap:6px}}
 .cyban+.fchips{margin-top:14px}
+html .cybtn,html[data-theme="dark"] .cybtn,html.px .cybtn{color:#071238!important}
