@@ -1411,3 +1411,17 @@ html[data-theme="dark"] .beyond b.silv{color:#c0c7d0}
   html .dock button,html .dock button[aria-current="page"]{flex:1 1 0!important;width:0!important;min-width:0!important;max-width:none!important;padding-left:0!important;padding-right:0!important}
   html .dock button[aria-current="page"]{background:var(--y)!important;color:#02194a!important}
 }
+
+/* short Projects page: repo names as small chips, long card lists folded */
+.repomini ul,#projects .head .repomini>ul{display:flex;flex-wrap:wrap;gap:4px;flex:none;align-content:flex-start}
+.repomini ul>li:not(.legend){flex:0 0 auto}
+.repomini .rrow,#projects .head .repomini .rrow{min-height:0;height:auto;padding:2px 8px;gap:4px;border-radius:999px}
+.repomini .ri,.repomini .rt small{display:none}
+.repomini .rt b{font-size:.68rem;display:block;white-space:nowrap}
+.repomini .rrow.priv span{font-size:.6rem}
+.repomini li.legend{flex:1 0 100%;flex-direction:row;flex-wrap:wrap;align-items:center;gap:4px 12px;margin-top:4px}
+.repomini .legend ul{display:flex;flex-wrap:wrap;gap:4px 10px}
+@media (min-width:1000px){#projects .head .repomini{align-self:start}}
+#pp3 .card.demo>span:first-of-type,#pp4 .card.demo>span:first-of-type{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.demos.less>.card:nth-child(n+11){display:none}
+.showall{display:block;margin:14px auto 0}

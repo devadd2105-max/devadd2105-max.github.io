@@ -167,3 +167,11 @@ box.addEventListener('mouseenter',function(){paused=true});box.addEventListener(
 box.addEventListener('focusin',function(){paused=true});box.addEventListener('focusout',function(){paused=false});
 paint();restart();
 })();
+
+/* All repos and Security tabs start folded */
+(function(){[].forEach.call(document.querySelectorAll('#pp3 .demos,#pp4 .demos'),function(list){
+ var n=list.querySelectorAll(':scope>.card').length;if(n<=10)return;
+ var b=document.createElement('button');b.type='button';b.className='btn sm showall';
+ function set(less){list.classList.toggle('less',less);b.textContent=less?'Show all '+n:'Show fewer';b.setAttribute('aria-expanded',String(!less))}
+ b.addEventListener('click',function(){var less=!list.classList.contains('less');set(less);if(less)document.getElementById('prt').scrollIntoView({block:'start'})});
+ list.after(b);set(true)})})();
