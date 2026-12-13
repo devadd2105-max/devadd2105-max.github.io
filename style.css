@@ -1313,7 +1313,7 @@ html .medal.e.x{background:radial-gradient(circle at 30% 25%,#fff1a8,var(--pop,#
 /* pulse card fills its column and ends level with the repo box */
 @media (min-width:1000px){
   #projects .head{grid-template-rows:auto auto auto 1fr}
-  #projects .head .ghp{max-width:none;grid-row:4;align-self:start;display:flex;flex-direction:column;justify-content:space-between;gap:12px;margin-top:18px;box-sizing:border-box}
+  #projects .head .ghp{max-width:none;grid-row:4;align-self:stretch;display:flex;flex-direction:column;justify-content:space-between;gap:12px;margin-top:18px;box-sizing:border-box}
   #projects .head .ghp .ghp-lang{margin-top:0}
 }
 @media (min-width:1000px){
@@ -1425,3 +1425,27 @@ html[data-theme="dark"] .beyond b.silv{color:#c0c7d0}
 #pp3 .card.demo>span:first-of-type,#pp4 .card.demo>span:first-of-type{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 .demos.less>.card:nth-child(n+11){display:none}
 .showall{display:block;margin:14px auto 0}
+
+/* the repo box fills the whole header height, with no gap underneath */
+@media (min-width:1000px){
+  #projects .head .repomini{align-self:stretch}
+  #projects .head .repomini>ul{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-template-rows:repeat(13,minmax(24px,1fr)) auto;grid-auto-rows:auto;flex:1;gap:5px;align-content:stretch}
+  #projects .head .repomini li.legend{grid-column:1 / -1}
+  #projects .head .repomini .rrow{height:100%;border-radius:10px}
+  #projects .head .repomini .rrow{padding:1px 7px}
+  #projects .head .repomini .rt b{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:.66rem}
+}
+/* links to the security portfolio */
+.cybtn{display:inline-flex;align-items:center;gap:6px;height:38px;padding:0 14px;border-radius:999px;background:#fdc500;color:#071238;font-weight:700;font-size:.82rem;text-decoration:none;white-space:nowrap}
+.cybtn:hover,.cybtn:focus-visible{background:#ffd84a}
+.cyban{display:flex;align-items:center;gap:14px;margin:0 0 14px;padding:12px 18px;border-radius:var(--r);background:#071238;border:2px solid #fdc500;color:#fff;text-decoration:none}
+.cyban:hover,.cyban:focus-visible{background:#0f1f5c}
+.cy-i{font-size:1.5rem}
+.cy-t{display:flex;flex-direction:column;flex:1;min-width:0}
+.cy-t b{font-size:1.05rem;color:#ffd84a}
+.cy-t span{font-size:.82rem;opacity:.9}
+.cy-go{flex:none;font-weight:700;color:#ffd84a}
+#projects .head+.cyban,#projects .cyban{margin:16px 0 0}
+@media (max-width:760px){.cybtn .cy-l{display:none}.cybtn{padding:0 10px}.cy-t span{display:none}}
+@media (max-width:480px){.topbar .brand>span:last-child{display:none}.topbar .tools{gap:6px}}
+.cyban+.fchips{margin-top:14px}
