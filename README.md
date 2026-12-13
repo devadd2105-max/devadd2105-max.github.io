@@ -1,5 +1,7 @@
 # Balamurugan Devadarshan — portfolio
 
+**Live:** [devadd2105-max.github.io](https://devadd2105-max.github.io/)
+
 A hand-built, single-page interactive portfolio: HTML + CSS + vanilla JavaScript. No framework, no build step, no dependencies.
 
 ## Put it online for free (GitHub Pages)
