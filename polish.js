@@ -145,18 +145,20 @@ setInterval(function(){if(document.hidden)return;if(data&&data.repos[0])WHEN.tex
 
 /* Featured repo: rotates through the public repo cards every 30 seconds */
 (function(){var box=document.getElementById('feat');if(!box)return;
-var cards=[].slice.call(document.querySelectorAll('#pp3 a.card.demo'));if(!cards.length)return;
+var PICK=['Clearway','Wire-Watch','Flag-Lab','Shutter-Path','Focal','Decision-11','Pac-Man-Reimagined-2'];
+var all=[].slice.call(document.querySelectorAll('#pp3 a.card.demo'));
+var cards=PICK.map(function(n){return all.filter(function(a){return new RegExp('/'+n+'/?$').test(a.href)})[0]}).filter(Boolean);if(!cards.length)return;
 var items=cards.map(function(a){var b=a.querySelector('b'),sp=a.querySelectorAll('span');
  var ic=a.querySelector('.ri'),lang=a.querySelector('span.mono');
- return{href:a.href,c:a.style.getPropertyValue('--c')||'#3b82f6',ic:ic?ic.textContent:'',name:b?b.textContent.replace(ic?ic.textContent:'','').trim():'',desc:sp[0]?sp[0].textContent:'',lang:lang?lang.textContent:''}});
-var i=Math.floor(Math.random()*items.length),paused=false,timer=null,reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches;
+ return{href:a.href,c:a.style.getPropertyValue('--c')||'#3b82f6',ic:ic?ic.textContent:'',name:b?b.textContent.replace(ic?ic.textContent:'','').trim():'',desc:sp[0]?sp[0].textContent:'',lang:lang?lang.textContent:'',go:(a.querySelector('em')||{}).textContent||'Open'}});
+var i=0,paused=false,timer=null,reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches;
 box.hidden=false;
 var body=document.createElement('div');body.className='feat-b';var dots=document.createElement('div');dots.className='feat-d';
 box.appendChild(body);box.appendChild(dots);
 items.forEach(function(_,k){var d=document.createElement('button');d.type='button';d.setAttribute('aria-label','Show featured repo '+(k+1)+' of '+items.length);d.addEventListener('click',function(){show(k);restart()});dots.appendChild(d)});
 function esc(t){var e=document.createElement('div');e.textContent=t;return e.innerHTML}
 function paint(){var it=items[i];box.style.setProperty('--c',it.c);
- body.innerHTML='<span class="ghp-k mono">Featured repository</span><b class="feat-n"><i aria-hidden="true">'+esc(it.ic)+'</i> '+esc(it.name)+'</b><p>'+esc(it.desc)+'</p><span class="feat-m"><span class="mono">'+esc(it.lang)+'</span><a class="feat-a" href="'+it.href+'" target="_blank" rel="noopener">View code &#8599;</a></span>';
+ body.innerHTML='<span class="ghp-k mono">Featured repository</span><b class="feat-n"><i aria-hidden="true">'+esc(it.ic)+'</i> '+esc(it.name)+'</b><p>'+esc(it.desc)+'</p><span class="feat-m"><span class="mono">'+esc(it.lang)+'</span><a class="feat-a" href="'+it.href+'" target="_blank" rel="noopener">'+esc(it.go)+'</a></span>';
  [].forEach.call(dots.children,function(d,k){d.classList.toggle('on',k===i);d.setAttribute('aria-current',k===i?'true':'false')})}
 function show(k){i=(k+items.length)%items.length;if(reduce){paint();return}
  body.classList.add('out');setTimeout(function(){paint();body.classList.remove('out')},220)}
