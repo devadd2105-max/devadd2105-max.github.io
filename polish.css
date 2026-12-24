@@ -377,19 +377,7 @@ html.px .demo em{font-style:normal;font-size:.78rem;color:var(--pop,#fdc500);mar
 html.px .demo:hover,html.px .demo:focus-visible{border-color:var(--pop,#fdc500);transform:translateY(-2px)}
 @media (prefers-reduced-motion:reduce){html.px .demo{transition:none}html.px .demo:hover{transform:none}}
 
-/* ---- the DIS feature */
-.dis-spot{display:flex;align-items:center;gap:16px;width:100%;margin:0 0 14px;padding:10px 20px 10px 10px;border:0;border-radius:var(--r);background:#ffd84d;color:#071238;text-align:left;font:inherit;cursor:pointer}
-.dis-spot img{width:104px;height:70px;object-fit:cover;object-position:30% 35%;border-radius:10px;flex:none}
-.dis-spot b{display:block;font-weight:800;font-size:1.1rem}
-.dis-spot span{font-size:.9rem}
-.dis-spot em{margin-left:auto;font-style:normal;font-weight:800;white-space:nowrap}
-@media (max-width:640px){.dis-spot em{display:none}.dis-spot img{width:76px;height:60px}}
-
 /* ---- polish pass */
-.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:0 0 14px}
-.duo>.cyban,.duo>.dis-spot{margin:0;height:100%}
-.duo>.dis-spot em{display:none}
-@media (max-width:900px){.duo{grid-template-columns:1fr}}
 .bento .tile:has(>.tprev) .tag{max-width:calc(100% - 90px)}
 .bento .tile:has(>.tprev) h3{padding-right:90px}
 html:not([data-theme="dark"]) .beyond b.gold{color:#875f00}
