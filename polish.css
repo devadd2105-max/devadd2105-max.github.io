@@ -384,3 +384,26 @@ html.px .demo:hover,html.px .demo:focus-visible{border-color:var(--pop,#fdc500);
 .dis-spot span{font-size:.9rem}
 .dis-spot em{margin-left:auto;font-style:normal;font-weight:800;white-space:nowrap}
 @media (max-width:640px){.dis-spot em{display:none}.dis-spot img{width:76px;height:60px}}
+
+/* ---- polish pass */
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:0 0 14px}
+.duo>.cyban,.duo>.dis-spot{margin:0;height:100%}
+.duo>.dis-spot em{display:none}
+@media (max-width:900px){.duo{grid-template-columns:1fr}}
+.bento .tile:has(>.tprev) .tag{max-width:calc(100% - 90px)}
+.bento .tile:has(>.tprev) h3{padding-right:90px}
+html:not([data-theme="dark"]) .beyond b.gold{color:#875f00}
+html:not([data-theme="dark"]) .beyond b.silv{color:#566070}
+html:not([data-theme="dark"]) .feat-a{color:color-mix(in srgb,var(--c,var(--y)) 72%,#000)}
+.ghp-k{color:var(--mu)}
+@media (min-width:1000px){
+  .panel.hasph{grid-template-columns:repeat(2,minmax(0,1fr));align-content:start}
+  .panel.hasph>.pbody{grid-column:1/-1}
+  .panel.hasph>figure.pf.pf{grid-column:auto;margin:0;display:flex;flex-direction:column}
+  .panel.hasph>figure.pf.pf img{width:100%;height:auto;aspect-ratio:4/3;max-height:none;object-fit:cover}
+  .panel.hasph>figure.pf figcaption{flex:1}
+  .panel.hasph>figure.pf.pf:last-child:nth-child(even){grid-column:1/-1}
+  .panel.hasph>figure.pf.pf:last-child:nth-child(even) img{aspect-ratio:16/9}
+}
+.ghp-feature .mono,#projects .head .ghp .mono{color:var(--mu)!important}
+@media (min-width:1000px){.panel.hasph>figure.pf.pf{align-self:stretch}}
