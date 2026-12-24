@@ -42,7 +42,7 @@
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap">
 <link rel="stylesheet" href="style.css?v=20261213d">
-<link rel="stylesheet" href="polish.css?v=35a99f01">
+<link rel="stylesheet" href="polish.css?v=36a99f01">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -69,6 +69,7 @@
 <section tabindex="-1" class="view active" id="home" data-title="Home" aria-labelledby="hero-title">
   <div class="wrap home">
     <a class="cyban" href="https://devadd2105-max.github.io/Cyber-Portfolio/"><span class="cy-i" aria-hidden="true">&#128737;&#65039;</span><span class="cy-t"><b>Cybersecurity portfolio</b><span>My security tools, ATT&amp;CK coverage and reflections, on their own site</span></span><span class="cy-go">Open &rarr;</span></a>
+    <button type="button" class="dis-spot" data-modal="m-dis"><img src="moments/sentinel-dis-feature.webp" alt="" width="983" height="862"><span><b>Featured in the DIS&rsquo;s Instagram post</b>In the first photo, volunteering at the Sentinel lower secondary events, 27 Nov 2026</span><em>See it &rarr;</em></button>
     <div class="bh">
       <div class="bt bt-name">
         <p class="status"><span class="dot"></span> Open to internships &amp; programmes</p>
@@ -718,6 +719,19 @@
       <p>A hands-on Python course at NTU's College of Computing and Data Science, where we learned the basics and then built a project in teams. My group of four, from four different JCs, built a password strength checker: it scores a password on length, capital and lowercase letters, digits and symbols, then rates it weak, medium or strong. Earned a certificate.</p>
       <figure class="mfig" style="max-width:420px;margin-inline:auto"><img src="moments/seentu-poster.webp" style="width:100%;height:auto;object-fit:cover;aspect-ratio:1000/1345" alt="Handwritten team poster for the Password Strength Checker project, listing the five password criteria and the weak, medium and strong score rules" width="1000" height="1345"><figcaption>Our team's plan for the Password Strength Checker</figcaption></figure>
     </div>
+    <div class="more" id="m-dis" data-title="Featured by the DIS: Sentinel lower secondary events">
+      <span class="tag mono">Service · 27 Nov 2026</span>
+      <p><strong>I am in the first photo of the Digital and Intelligence Service&rsquo;s Instagram post about the day.</strong> I volunteered at both Sentinel lower secondary events at the School of Science and Technology: the Year 1 Cyber Sports Day in the morning and the Year 2 Sentinel Challenge in the afternoon.</p>
+      <p><a href="https://www.instagram.com/thesingaporedis/p/DgWe0xema4w/" target="_blank" rel="noopener">See the post on Instagram &#8599;</a></p>
+      <figure class="mfig"><img src="moments/sentinel-dis-feature.webp" alt="Helping three lower secondary participants at their laptops at a Sentinel event; their faces are blurred" width="983" height="862" loading="lazy" style="aspect-ratio:983/862"><figcaption>From the DIS&rsquo;s post. Participants&rsquo; faces are blurred here.</figcaption></figure>
+      <figure class="mfig"><img src="moments/sentinel-pass.webp" alt="Sentinel 2026 card with the DIS logo" width="700" height="660" loading="lazy" style="aspect-ratio:700/660"><figcaption>Sentinel 2026</figcaption></figure>
+    </div>
+    <div class="more" id="m-brainhack" data-title="Sentinel@BrainHack 2026">
+      <span class="tag mono">Event · 11 Jun 2026</span>
+      <p>Took part in Sentinel@BrainHack.</p>
+      <figure class="mfig"><img src="moments/brainhack-team.webp" alt="Four students with laptops at Sentinel@BrainHack" width="1400" height="880" loading="lazy" style="aspect-ratio:1400/880"><figcaption>At our table</figcaption></figure>
+      <figure class="mfig"><img src="moments/brainhack-group.webp" alt="Group photo of everyone at Sentinel@BrainHack" width="1400" height="945" loading="lazy" style="aspect-ratio:1400/945"><figcaption>Everyone at Sentinel@BrainHack</figcaption></figure>
+    </div>
     <div class="more" id="m-emcee" data-title="Event Emcee, Sentinel Cyber Sports Day (JC) 2026">
       <span class="tag mono">Service · 15 Aug 2026</span>
       <p>Emceed the JC Cyber Sports Day at Raffles Institution as a Sentinel youth volunteer. It pulls together my public-speaking background and my interest in cybersecurity.</p>
@@ -779,6 +793,18 @@
     </div>
     <h3 class="grph">Competitions and events</h3>
     <div class="bento b3">
+      <button type="button" class="card tile" data-modal="m-dis"><img class="tprev" src="moments/sentinel-dis-feature.webp" alt="" loading="lazy" decoding="async">
+        <span class="tag mono">Featured by the DIS</span>
+        <h3>Sec school events</h3>
+        <p>Volunteered at both events on 27 Nov 2026. I am in the first photo of the DIS&rsquo;s Instagram post.</p>
+        <span class="go">Details</span>
+      </button>
+      <button type="button" class="card tile" data-modal="m-brainhack"><img class="tprev" src="moments/brainhack-team.webp" alt="" loading="lazy" decoding="async">
+        <span class="tag mono">Event · 11 Jun 2026</span>
+        <h3>Sentinel@BrainHack</h3>
+        <p>Took part in Sentinel@BrainHack.</p>
+        <span class="go">Details</span>
+      </button>
       <button type="button" class="card tile" data-modal="m-ctf">
         <span class="tag mono">Competition</span>
         <h3>Cyber Sports Day CTF</h3>
